@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gas laws in flight</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="gaslaws.css">
+  <script src="../../js/theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <p class="site-title">Tool Portal</p>
+    <button id="theme-toggle" class="theme-toggle" type="button">Switch to dark theme</button>
+  </header>
+
+  <main>
+    <a class="back-link" href="../../index.html">&larr; Back to portal</a>
+    <h1>Gas laws in flight</h1>
+    <p>Air pressure drops as an aircraft climbs, and three simple gas laws explain what that does to the human body. Move the slider and watch all three at once.</p>
+    <section class="learn">
+      <h2 class="learn-label">Learning objective</h2>
+      <p>Apply Boyle's, Dalton's, and Henry's laws to explain why trapped gas expands, why less oxygen is available, and why dissolved nitrogen can form bubbles at altitude.</p>
+    </section>
+
+    <h2>Choose conditions</h2>
+    <form class="tool-form" onsubmit="return false">
+      <div class="slider-field">
+        <label for="altitude">Altitude: <output id="altitude-value" for="altitude"></output></label>
+        <input id="altitude" type="range" min="0" max="45000" step="1000" value="35000">
+      </div>
+      <div class="field">
+        <label for="volume">Gas trapped in the body at sea level (litres)</label>
+        <input id="volume" type="number" inputmode="decimal" min="0.1" step="0.1" value="1">
+      </div>
+    </form>
+    <p id="layer" class="layer-label" aria-live="polite"></p>
+
+    <div class="law-grid">
+      <div id="boyle-result" class="result" aria-live="polite"></div>
+      <div id="dalton-result" class="result" aria-live="polite"></div>
+      <div id="henry-result" class="result" aria-live="polite"></div>
+    </div>
+
+    <div class="explanation">
+      <h2>The three laws in one line each</h2>
+      <ul class="facts">
+        <li><strong>Boyle's law:</strong> at constant temperature, the volume of a gas is inversely proportional to its pressure (P &times; V stays constant).</li>
+        <li><strong>Dalton's law:</strong> the total pressure of a gas mixture is the sum of the partial pressures of its gases.</li>
+        <li><strong>Henry's law:</strong> at a fixed temperature, the amount of gas dissolved in a liquid is proportional to the pressure of that gas.</li>
+      </ul>
+      <p>The air is about 78% nitrogen, 21% oxygen, and 1% other gases. The lowest layer, the troposphere, reaches about 33,000 ft (10 km), and the stratosphere lies above it.</p>
+    </div>
+
+    <section class="learn">
+      <h2 class="learn-label">Key takeaway</h2>
+      <p>The air does not run out of oxygen as you climb. Its pressure falls, so each breath delivers less oxygen and gas inside the body expands. These are physical laws, so the answer is equipment and procedures, not willpower.</p>
+    </section>
+    <section class="learn">
+      <h2 class="learn-label">Think about it</h2>
+      <p>Passengers with a cold sometimes have painful ears or sinuses on descent. Using Boyle's law, why might an airline care about this, and what could it do?</p>
+      <details>
+        <summary>Show a discussion point</summary>
+        <p>Trapped gas changes volume as pressure changes, and blocked passages cannot equalize. Airlines can give clear advice to passengers and crew, and managers can plan for crew who are unwell, because discomfort and distraction affect performance.</p>
+      </details>
+    </section>
+    <p class="note">For learning only. Pressures come from a standard atmosphere model and a simplified air composition, and real values vary with weather and location. Do not use them for real flight-safety decisions.</p>
+  </main>
+
+  <script src="../altitude/model.js"></script>
+  <script src="model.js"></script>
+  <script src="page.js"></script>
+</body>
+</html>

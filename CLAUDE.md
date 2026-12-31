@@ -28,6 +28,8 @@ A web portal where students try out small web tools. The subject area is aviatio
 - `tools/fatigue/` - the fatigue and alertness check (`index.html`, `model.js` for the maths, `page.js` for the page, `fatigue.css`)
 - `tools/altitude/` - the altitude and hypoxia explorer (`index.html`, `model.js`, `page.js`, `altitude.css`)
 - `tools/disorientation/` - the spatial disorientation illusions (`index.html`, `illusions.js` for the data, `page.js`, `disorientation.css`)
+- `tools/gaslaws/` - gas laws in flight (`index.html`, `model.js` for the maths, reusing `tools/altitude/model.js` for pressure, `page.js`, `gaslaws.css`)
+- `tools/fitness/` - the fit to fly checker (`index.html`, `rules.js` for the lesson rules, `page.js`, `fitness.css`)
 - `tools/decompression/` - cabin decompression and hyperventilation (`index.html`, `data.js` for the lesson table and symptom lists, `page.js`, `decompression.css`)
 - `css/styles.css` - the design tokens (colors, fonts, spacing) and shared components; every page loads it
 - `css/background.css` - the aviation background artwork; `styles.css` imports it, so pages get it automatically
@@ -158,6 +160,13 @@ Rules:
   - Inputs: altitude, rapid or progressive decompression, and activity level.
   - Outputs: approximate time of useful consciousness, a comparison of the three scenarios, recovery steps, and a symptom picker showing which symptoms the lesson lists for hyperventilation, hypoxia, or both.
   - The time table and symptom lists are copied from the lesson slides; check them against an official source. Clearly marked as for learning only.
+- [x] Gas laws in flight (done; based on the Lesson 16 course slides).
+  - Input: altitude slider and a volume of trapped gas.
+  - Outputs: Boyle's law gas expansion, Dalton's law partial pressures, Henry's law dissolved nitrogen.
+- [x] Fit to fly checker (done; based on the Lesson 17 course slides).
+  - Inputs: last alcohol, medication, food, and current condition, with three example scenarios.
+  - Output: not fit, fit with concerns, or no issues, with the lesson rule behind each finding.
+  - The rules (including the 8-hour alcohol rule) come from the lesson slides; check them against the current regulations.
 - [ ] Further tools: not planned yet. Add them one at a time, using the steps above.
 
 ## Notes for Claude

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fit to fly checker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="fitness.css">
+  <script src="../../js/theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <p class="site-title">Tool Portal</p>
+    <button id="theme-toggle" class="theme-toggle" type="button">Switch to dark theme</button>
+  </header>
+
+  <main>
+    <a class="back-link" href="../../index.html">&larr; Back to portal</a>
+    <h1>Fit to fly checker</h1>
+    <p>A pilot's job is mostly mental, so fitness covers far more than being able to walk onto the aircraft. Describe a crew member's situation and see which rules and warnings from the lesson apply.</p>
+    <section class="learn">
+      <h2 class="learn-label">Learning objective</h2>
+      <p>Apply the lesson's conditions for fitness to fly to a given scenario, covering medication, alcohol, food, illness, ear problems, and mental fitness.</p>
+    </section>
+
+    <h2>Describe the situation</h2>
+    <p>Start from an example, or fill in your own.</p>
+    <div id="presets" class="presets"></div>
+
+    <form id="fitness-form" class="tool-form" onsubmit="return false">
+      <div class="field">
+        <label for="alcohol">Last alcoholic drink</label>
+        <select id="alcohol"></select>
+      </div>
+      <fieldset class="field">
+        <legend>Medication taken</legend>
+        <div id="medications"></div>
+      </fieldset>
+      <fieldset class="field">
+        <legend>Eaten in the last half day</legend>
+        <div id="foods"></div>
+      </fieldset>
+      <fieldset class="field">
+        <legend>Current condition</legend>
+        <div id="conditions"></div>
+      </fieldset>
+    </form>
+
+    <div id="fitness-result" class="result" aria-live="polite"></div>
+
+    <section class="learn">
+      <h2 class="learn-label">Key takeaway</h2>
+      <p>Fitness to fly is about performance as well as health. Alcohol, medicines, illness, poor sleep, and stress all reduce the judgement that safe flying depends on, and the person affected is often the least able to notice.</p>
+    </section>
+    <section class="learn">
+      <h2 class="learn-label">Think about it</h2>
+      <p>A pilot has a cold and was prescribed an antihistamine, but the flight is the only one the operator can crew tomorrow. What should a manager's culture and procedures make easy for that pilot to do?</p>
+      <details>
+        <summary>Show a discussion point</summary>
+        <p>The checker marks this pilot as not fit, because antihistamines are listed as incompatible with flying. A safety culture makes it easy and blame-free to report sick, and rosters need standby crew so that telling the truth does not cause a cancelled flight or a penalty.</p>
+      </details>
+    </section>
+    <p class="note">For learning only. The rules follow the course lesson (including the 8-hour alcohol rule) and are simplified. Real fitness decisions rest with the aviation medical examiner, the operator, and the aviation authority, so check the current regulations and do not use this tool for real decisions.</p>
+  </main>
+
+  <script src="rules.js"></script>
+  <script src="page.js"></script>
+</body>
+</html>
