@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decompression and hyperventilation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="decompression.css">
+  <script src="../../js/theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <p class="site-title">Tool Portal</p>
+    <button id="theme-toggle" class="theme-toggle" type="button">Switch to dark theme</button>
+  </header>
+
+  <main>
+    <a class="back-link" href="../../index.html">&larr; Back to portal</a>
+    <h1>Decompression and hyperventilation</h1>
+    <p>When cabin pressure is lost, the crew has only seconds or minutes to act. Choose a scenario to see how long that is, then explore how hyperventilation and hypoxia can look alike.</p>
+    <section class="learn">
+      <h2 class="learn-label">Learning objective</h2>
+      <p>Explain how altitude, the type of decompression, and activity level change the time of useful consciousness, and describe the overlap between the symptoms of hyperventilation and hypoxia.</p>
+    </section>
+
+    <h2>Cabin decompression</h2>
+    <form class="tool-form" onsubmit="return false">
+      <div class="field">
+        <label for="altitude">Altitude when pressure is lost</label>
+        <select id="altitude"></select>
+      </div>
+      <div class="field">
+        <label for="decompression-type">Type of decompression</label>
+        <select id="decompression-type">
+          <option value="progressive">Progressive (gradual loss)</option>
+          <option value="rapid">Rapid (sudden loss)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="activity">Activity level</label>
+        <select id="activity">
+          <option value="rest">Seated at rest</option>
+          <option value="active">Moderately active</option>
+        </select>
+        <p id="activity-hint" class="field-hint" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <div id="decompression-result" class="result" aria-live="polite"></div>
+
+    <h3>All three scenarios at this altitude</h3>
+    <p class="chart-caption">Longer bars mean more time. The scale is logarithmic so that seconds and minutes fit together.</p>
+    <div id="comparison"></div>
+
+    <div class="explanation">
+      <h2>What decides how bad a decompression is?</h2>
+      <ul class="facts">
+        <li>Size of the cabin rupture or number of lost windows</li>
+        <li>Altitude of the aircraft</li>
+        <li>Pressure difference between the cabin and the outside air</li>
+        <li>Volume of the cabin</li>
+        <li>Position of the rupture or lost window</li>
+      </ul>
+    </div>
+
+    <h2>Hyperventilation or hypoxia?</h2>
+    <p>Hyperventilation is over-breathing: breathing so fast that carbon dioxide leaves the body faster than it should. Stress, anxiety, excitement, motion sickness, vibration, heat, acceleration, and hypoxia itself can trigger it. Tick the symptoms a person reports.</p>
+    <div id="symptom-list" class="symptom-list"></div>
+    <div id="symptom-result" class="result" aria-live="polite"></div>
+
+    <div class="explanation">
+      <h2>Treating hyperventilation</h2>
+      <ul class="facts">
+        <li>Breathe out slowly through pursed lips and breathe in through the nose.</li>
+        <li>Or take 6 to 12 easy, natural breaths with a small paper bag held over the mouth and nose, then remove the bag and keep breathing easily. Rebreathing exhaled air puts carbon dioxide back into the blood.</li>
+      </ul>
+    </div>
+
+    <section class="learn">
+      <h2 class="learn-label">Key takeaway</h2>
+      <p>The higher the altitude and the faster the pressure loss, the less time people have to act, and hyperventilation can add to the confusion. Managers cannot rely on people noticing symptoms in time, so procedures, equipment, and training have to work without that.</p>
+    </section>
+    <section class="learn">
+      <h2 class="learn-label">Think about it</h2>
+      <p>A decompression happens at 40,000 ft. Compare the scenarios in the tool. How does this affect what you expect of crew training and of safety briefings for passengers?</p>
+      <details>
+        <summary>Show a discussion point</summary>
+        <p>At 40,000 ft the lesson table gives only about 12 to 25 seconds, depending on the scenario. Actions such as putting on a mask must be automatic, and regular practice and clear, short briefings matter because there is no time to work things out in the moment.</p>
+      </details>
+    </section>
+    <p class="note">For learning only. Times are approximate figures from the course lesson for healthy adults and vary from person to person, so they must not be used for real flight-safety decisions. The symptom lists are simplified from the lesson, and a real medical condition needs a qualified person.</p>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="page.js"></script>
+</body>
+</html>

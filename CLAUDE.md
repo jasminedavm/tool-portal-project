@@ -28,6 +28,7 @@ A web portal where students try out small web tools. The subject area is aviatio
 - `tools/fatigue/` - the fatigue and alertness check (`index.html`, `model.js` for the maths, `page.js` for the page, `fatigue.css`)
 - `tools/altitude/` - the altitude and hypoxia explorer (`index.html`, `model.js`, `page.js`, `altitude.css`)
 - `tools/disorientation/` - the spatial disorientation illusions (`index.html`, `illusions.js` for the data, `page.js`, `disorientation.css`)
+- `tools/decompression/` - cabin decompression and hyperventilation (`index.html`, `data.js` for the lesson table and symptom lists, `page.js`, `decompression.css`)
 - `css/styles.css` - the design tokens (colors, fonts, spacing) and shared components; every page loads it
 - `css/background.css` - the aviation background artwork; `styles.css` imports it, so pages get it automatically
 - `js/theme.js` - the light/dark theme toggle
@@ -153,6 +154,10 @@ Rules:
   - Homepage wording speaks to future aviation managers, with a "Why it matters" line for each tool.
   - Each tool has a learning objective, key takeaway, and reflection question.
   - Livelier visuals: boarding-pass tool rows, a plane flying across the hero, and a plane icon in the header.
+- [x] Decompression and hyperventilation (done; based on the Lesson 15 course slides).
+  - Inputs: altitude, rapid or progressive decompression, and activity level.
+  - Outputs: approximate time of useful consciousness, a comparison of the three scenarios, recovery steps, and a symptom picker showing which symptoms the lesson lists for hyperventilation, hypoxia, or both.
+  - The time table and symptom lists are copied from the lesson slides; check them against an official source. Clearly marked as for learning only.
 - [ ] Further tools: not planned yet. Add them one at a time, using the steps above.
 
 ## Notes for Claude

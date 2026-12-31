@@ -1,0 +1,154 @@
+.tool-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+  max-width: 30rem;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem;
+  background: var(--bg);
+  color: var(--text);
+  border: var(--rule) solid var(--text);
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+.field select:disabled {
+  color: var(--muted);
+}
+
+.field-hint {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+.result-score {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.result h3 {
+  margin: var(--space-2) 0 var(--space-1);
+}
+
+.facts {
+  margin: 0 0 var(--space-2);
+  padding-left: var(--space-3);
+}
+
+.chart-caption {
+  margin: 0 0 var(--space-1);
+  color: var(--muted);
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.25rem;
+  max-width: 42rem;
+  margin-bottom: var(--space-2);
+  padding: var(--space-1);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.bar-row.is-selected {
+  border: var(--rule) solid var(--accent);
+}
+
+.bar-label,
+.bar-value {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.bar-row.is-selected .bar-label,
+.bar-row.is-selected .bar-value {
+  font-weight: 700;
+}
+
+.bar-value {
+  color: var(--accent);
+}
+
+.bar-track {
+  display: block;
+  height: 0.75rem;
+  border: 1px solid var(--text);
+  border-radius: var(--radius);
+}
+
+.bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+.symptom-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-1);
+  max-width: 42rem;
+}
+
+.symptom {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: var(--space-1);
+  min-height: 44px;
+  padding: 0.25rem var(--space-1);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.symptom input {
+  width: 1.5rem;
+  height: 1.5rem;
+  accent-color: var(--accent);
+}
+
+.symptom-group {
+  grid-column: 2;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.symptom:has(input:checked) {
+  border: var(--rule) solid var(--accent);
+  font-weight: 700;
+}
+
+@media (min-width: 600px) {
+  .bar-row {
+    grid-template-columns: 14rem 1fr 7rem;
+    align-items: center;
+    gap: var(--space-1);
+  }
+
+  .bar-value {
+    text-align: right;
+  }
+
+  .symptom-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
